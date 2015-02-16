@@ -21,8 +21,6 @@ Tras preguntar contraseñas nos aparecerá esta pantalla:
 
 Luego ir al navegador y poner http://192.168.1.126/phpmyadmin (la IP correspondiente al servidor donde lo hemos instalado).  
 
-![](http://192.168.1.126/phpMyAdmin.png)   
-
 Nos pide configurar el idioma.  
     
 En usuario poner root y nuestra contraseña.  
