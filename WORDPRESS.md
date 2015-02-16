@@ -15,7 +15,10 @@ Una vez descargado, ir a INICIO--DESCARGAS--WORDPRESS.ZIP
 Descomprimirlo con el comando abrir en WORDPRESS 4.1(botón dr ratón)  
    
 Ir a Filezilla y pasar wordpress al servidor Ubuntu.  
-Tener la precaución de arrastrar el directorio que no tenga números ni guiones wordpress [-4.1-es]  
+Tener la precaución de arrastrar el directorio que no tenga números ni guiones wordpress [-4.1-es]   
+
+Crear una carpeta en cd /var/www/html que llamaremos wp-config.php  
+Trasladamos todos los archivos a esta carpeta.  
 
  
 ![](http://grabilla.com/0511b-b3fa74b4-ea59-4b13-a0cc-b85c8b1bc395.png)  
