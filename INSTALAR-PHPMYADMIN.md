@@ -19,6 +19,10 @@ Tras preguntar contraseñas nos aparecerá esta pantalla:
 
 ![](http://grabilla.com/0511b-23a1fc8c-db99-4c9d-a8fd-5d5d9148589b.png)
 
+Hay que cambiar el NAT a MODO PUENTE.
+
+Ejecutar el comando ifconfig para averiguar la IP real de la nueva máquina Ubuntu.  
+
 Luego ir al navegador y poner http://192.168.1.126/phpmyadmin (la IP correspondiente al servidor donde lo hemos instalado).  
 
 Nos pide configurar el idioma.  
