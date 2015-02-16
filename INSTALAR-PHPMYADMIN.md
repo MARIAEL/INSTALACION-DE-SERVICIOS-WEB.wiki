@@ -21,11 +21,14 @@ Tras preguntar contraseñas nos aparecerá esta pantalla:
 
 Luego ir al navegador y poner http://192.168.1.126/phpmyadmin (la IP correspondiente al servidor donde lo hemos instalado).  
 
-![](http://192.168.1.126/phpMyAdmin)   
+![](http://192.168.1.126/phpMyAdmin.png)   
 
-Nos pide configurar el idioma.    
-En usuario poner root y nuestra contraseña. 
+Nos pide configurar el idioma.  
+    
+En usuario poner root y nuestra contraseña.  
+ 
 Crear una base de datos que llamaremos wordpress1 y le indicamos el idioma (UTF8 SPANISH.CI)  
-A continuación entramos en la nueva base de datos que hemos creado (1wordpress1) y desde privilegios agregamos un usuario (servidor-11) y localhost, informando las contraseñas oportunas.
+  
+A continuación entramos en la nueva base de datos que hemos creado (1wordpress1) y desde privilegios agregamos un usuario (servidor-11) y localhost, informando las contraseñas oportunas.  
 
 Con esto finalizamos la instalación de phpMyAdmin.
