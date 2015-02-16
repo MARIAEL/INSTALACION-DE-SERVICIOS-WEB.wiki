@@ -25,12 +25,15 @@ Entramos y debemos informar estas casillas para configurarlo.
 ![](http://grabilla.com/0511b-0d82bc61-92be-48e3-ae57-11676694cc63.png)
 
 
-![](http://grabilla.com/0511b-dac1978f-b12b-46a7-9eb0-940fd54a79c1.html)  
+![](http://grabilla.com/0511b-dac1978f-b12b-46a7-9eb0-940fd54a79c1.png)  
 
 Este texto que aparece seleccionado hay que copiarlo en PUTTY porque hemos de crear un archivo para poder escribir las páginas web en el servidor.  
+
 Seguir los pasos siguientes:  
+ 
 Desde Putty seguir esta ruta:  
 cd /var/www/html 
+
 Ahora poner este comando:  
 sudo nano wp-config.php
 
